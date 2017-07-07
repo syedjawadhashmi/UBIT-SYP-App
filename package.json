@@ -5,9 +5,9 @@
   "main": "src/index.tsx",
   "scripts": {
     "clean": "rm -rf ./dist",
-    "build:prod": "webpack -p --define process.env.NODE_ENV='\"production\"' --progress --colors",
+    "build:prod": "node init && webpack -p --define process.env.NODE_ENV='\"production\"' --progress --colors",
     "serve": "webpack-dev-server --progress --inline --profile --colors --display-error-details --history-api-fallback true --open",
-    "start": "npm run serve"
+    "start": "node init && npm run serve"
   },
   "keywords": [
     "CRS"
